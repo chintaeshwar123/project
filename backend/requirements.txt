@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+chromadb
+pydantic
+python-dotenv
+python-multipart
+PyPDF2
+pdfplumber
+requests
